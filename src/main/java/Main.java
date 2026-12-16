@@ -42,6 +42,7 @@ public class Main {
         Arreglos.ejecutar();
         Condicionales.ejecutar();
         Ciclos.ejecutar();
+        Listas.ejecutar();
 
         // Entradas va al final porque se detiene a esperar que el usuario escriba.
         Entradas.ejecutar();
