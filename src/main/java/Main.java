@@ -40,6 +40,8 @@ public class Main {
         ConversionTipos.ejecutar();
         OperacionesMath.ejecutar();
         Arreglos.ejecutar();
+        Condicionales.ejecutar();
+        Ciclos.ejecutar();
 
         // Entradas va al final porque se detiene a esperar que el usuario escriba.
         Entradas.ejecutar();
